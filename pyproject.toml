@@ -1,0 +1,10 @@
+[project]
+name = "docx-to-pdf-merger"
+version = "0.1.0"
+dependencies = [
+    "PyPDF2==3.0.1",
+    "reportlab==4.0.4",
+    "docx2pdf==0.1.8",
+    "python-docx==1.1.0"
+]
+requires-python = ">=3.7"
